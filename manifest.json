@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "ページスクリーンショット",
+  "version": "1.0.0",
+  "description": "ページ全体のスクリーンショットを取得するEdge拡張機能",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "downloads",
+    "scripting",
+    "debugger",
+    "clipboardWrite"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "スクリーンショット取得"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}

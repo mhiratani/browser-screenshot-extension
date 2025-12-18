@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ページスクリーンショット</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">ページスクリーンショット</h1>
+    
+    <div class="action-toggle-section">
+      <div class="toggle-container">
+        <button class="toggle-btn active" data-action="save">💾 保存</button>
+        <button class="toggle-btn" data-action="copy">📋 クリップボードにコピー</button>
+      </div>
+    </div>
+    
+    <div class="settings-section" id="save-settings-section">
+      <div class="checkbox-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="save-as-dialog">
+          <span>保存時に場所を確認する</span>
+        </label>
+      </div>
+      <div id="folder-settings">
+        <label for="folder-name">デフォルト保存先フォルダ:</label>
+        <div class="folder-input-group">
+          <input type="text" id="folder-name" placeholder="screenshots">
+        </div>
+        <button id="save-settings" class="btn btn-secondary">保存先設定</button>
+      </div>
+    </div>
+    
+    <button id="capture-screenshot" class="btn btn-primary">スクリーンショット取得💫</button>
+    
+    <div id="status" class="status"></div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
